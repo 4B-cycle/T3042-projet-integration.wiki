@@ -3,7 +3,7 @@
 40 US en 9 epics, dont **25 MVP** détaillées au format EPHEC (critères Given/When/Then + tâches techniques).
 Les US « Plus tard » sont gardées en une ligne : on les détaillera quand elles entreront dans un sprint.
 
-Légende :  MVP ·  Done ·  en review ·  en partie fait ·  prototype MCP fait · 📌 à faire · ❌ cas d'erreur
+Légende :  MVP ·  Done ·  en review ·  en partie fait ·  prototype MCP fait ·  à faire ·  cas d'erreur
 
 ## Epic 1 – Tuteur pédagogique
 
@@ -27,7 +27,7 @@ En tant qu'**étudiant**, je veux poser une question sur mon cours dans le chat 
 
 ### US-02
 
-** US-02 · Être guidé sans recevoir la réponse** — 🔍 en review · Sprint 3 · anciennes US : 4, 16
+** US-02 · Être guidé sans recevoir la réponse** — en review · Sprint 3 · anciennes US : 4, 16
 
 En tant qu'**étudiant**, je veux que le tuteur me pose des questions et me donne des indices au lieu de la solution afin d'apprendre vraiment au lieu de recopier.
 
@@ -70,7 +70,7 @@ En tant qu'**étudiant**, je veux que le tuteur se souvienne de ce qu'on vient d
 
 ### US-05
 
-** US-05 · Recevoir un message clair en cas d'erreur** — 📌 à faire · Sprint 3 · anciennes US : 5
+** US-05 · Recevoir un message clair en cas d'erreur** —  à faire · Sprint 3 · anciennes US : 5
 
 En tant qu'**étudiant**, je veux un message compréhensible quand quelque chose ne marche pas afin de savoir quoi faire au lieu de voir un code d'erreur.
 
@@ -84,7 +84,7 @@ En tant qu'**étudiant**, je veux un message compréhensible quand quelque chose
 
 ### US-06
 
-** US-06 · Rester dans le sujet de mes cours** — 📌 à faire · Sprint 3 · anciennes US : 7
+** US-06 · Rester dans le sujet de mes cours** —  à faire · Sprint 3 · anciennes US : 7
 
 En tant qu'**étudiant**, je veux que le tuteur reste centré sur mes cours et mon organisation afin de ne pas être distrait et ne pas recevoir de réponses hors cadre.
 
@@ -204,7 +204,7 @@ En tant qu'**étudiant**, je veux recevoir un exercice sur une notion et un nive
 
 ### US-14
 
-** US-14 · Répondre et être corrigé progressivement** — 📌 à faire · Sprint 4 · anciennes US : 32, 33, 34, 35
+** US-14 · Répondre et être corrigé progressivement** —  à faire · Sprint 4 · anciennes US : 32, 33, 34, 35
 
 En tant qu'**étudiant**, je veux donner ma réponse, recevoir un indice si c'est faux, puis la correction afin de comprendre mon erreur.
 
@@ -232,7 +232,7 @@ En tant qu'étudiant, je veux une correction avec l'explication de chaque erreur
 
 ### US-17
 
-** US-17 · Que l'assistant retienne mes difficultés** — 🧪 prototype MCP · Sprint 4 · anciennes US : 37, 38, 41
+** US-17 · Que l'assistant retienne mes difficultés** —  prototype MCP · Sprint 4 · anciennes US : 37, 38, 41
 
 En tant qu'**étudiant**, je veux que mes erreurs répétées soient mémorisées afin de ne pas devoir les répéter à chaque conversation.
 
@@ -275,7 +275,7 @@ En tant qu'étudiant, je veux voir mes scores, mon historique, mes points forts 
 
 ### US-21
 
-** US-21 · Créer un rappel en le disant** — 🧪 prototype MCP · Sprint 3 · anciennes US : 102
+** US-21 · Créer un rappel en le disant** —  prototype MCP · Sprint 3 · anciennes US : 102
 
 En tant qu'**étudiant**, je veux créer un rappel en écrivant « rappelle-moi le labo vendredi 14 h » afin de ne pas oublier une tâche.
 
@@ -304,7 +304,7 @@ En tant qu'**étudiant**, je veux consulter, modifier et supprimer mes rappels a
 
 ### US-23
 
-** US-23 · Importer automatiquement mes deadlines Moodle** — 🧪 prototype MCP · Sprint 4 · anciennes US : 🆕 nouvelle
+** US-23 · Importer automatiquement mes deadlines Moodle** —  prototype MCP · Sprint 4 · anciennes US :  nouvelle
 
 En tant qu'**étudiant**, je veux connecter mon calendrier Moodle une seule fois afin de que mes devoirs deviennent des rappels sans rien encoder.
 
@@ -320,7 +320,7 @@ En tant qu'**étudiant**, je veux connecter mon calendrier Moodle une seule fois
 
 ### US-24
 
-** US-24 · Être prévenu avant chaque échéance** — 🧪 prototype MCP · Sprint 4 · anciennes US : 106, 109, 114
+** US-24 · Être prévenu avant chaque échéance** —  prototype MCP · Sprint 4 · anciennes US : 106, 109, 114
 
 En tant qu'**étudiant**, je veux une notification sur mon téléphone 3 jours, 1 jour et 2 heures avant afin d'avoir le temps de m'organiser.
 
@@ -390,7 +390,7 @@ En tant qu'**étudiant**, je veux poser ma question à voix haute au robot et en
 
 ### US-32
 
-** US-32 · Voir mon prochain rappel sur le robot** — 📌 à faire · Sprint 5 · anciennes US : 68, 116
+** US-32 · Voir mon prochain rappel sur le robot** —  à faire · Sprint 5 · anciennes US : 68, 116
 
 En tant qu'**étudiant**, je veux voir ma prochaine échéance sur l'écran du robot afin d'y penser dès que je m'installe.
 
@@ -404,7 +404,7 @@ En tant qu'**étudiant**, je veux voir ma prochaine échéance sur l'écran du r
 
 ### US-33
 
-**⭐ US-33 · Voir l'état de l'agent avec les LEDs** — 📌 à faire · Sprint 5 · anciennes US : 🆕 nouvelle
+**⭐ US-33 · Voir l'état de l'agent avec les LEDs** —  à faire · Sprint 5 · anciennes US :  nouvelle
 
 En tant qu'**étudiant**, je veux que les LEDs montrent si l'agent écoute, réfléchit, parle ou a une erreur afin de savoir quand parler.
 
@@ -475,5 +475,5 @@ En tant qu'étudiant, je veux renseigner mon niveau et mes objectifs dans mon pr
 
 ### US-40
 
-**US-40 · Choisir l'assistant de mon cours** — Plus tard · anciennes US : 🆕 nouvelle  
+**US-40 · Choisir l'assistant de mon cours** — Plus tard · anciennes US :  nouvelle  
 En tant qu'étudiant, je veux choisir le tuteur du cours que je révise afin d'avoir des réponses spécialisées.
