@@ -16,7 +16,6 @@ L'architecture suit la proposition du professeur :
    │  (orchestrateur)     │       │  (Azure)                    │
    │  - modèle « Assistant│       └────────────────────────────┘
    │    Etudiant »        │
-   │  - RAG : PDF du cours│
    └─────────┬────────────┘
              │ MCP (HTTP)
              ▼
