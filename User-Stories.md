@@ -3,7 +3,7 @@
 40 US en 9 epics, dont **25 MVP** détaillées au format EPHEC (critères Given/When/Then + tâches techniques).
 Les US « Plus tard » sont gardées en une ligne : on les détaillera quand elles entreront dans un sprint.
 
-Légende : ⭐ MVP · ✅ Done · 🔍 en review · 🟡 en partie fait · 🧪 prototype MCP fait · 📌 à faire · ❌ cas d'erreur
+Légende :  MVP ·  Done ·  en review ·  en partie fait ·  prototype MCP fait · 📌 à faire · ❌ cas d'erreur
 
 ## Epic 1 – Tuteur pédagogique
 
@@ -11,13 +11,13 @@ Légende : ⭐ MVP · ✅ Done · 🔍 en review · 🟡 en partie fait · 🧪 
 
 ### US-01
 
-**⭐ US-01 · Poser une question au tuteur** — 🟡 presque fini · Sprint 3 · anciennes US : 15, 79
+** US-01 · Poser une question au tuteur** —  presque fini · Sprint 3 · anciennes US : 15, 79
 
 En tant qu'**étudiant**, je veux poser une question sur mon cours dans le chat afin d'obtenir de l'aide à tout moment.
 
 **Critères de validation**
 - Given je suis connecté et j'ai choisi « Assistant Etudiant », When je pose une question sur le cours, Then je reçois une réponse en français en moins de 15 s.
-- ❌ Given le LLM ne répond pas, When j'envoie un message, Then je vois un message compréhensible (voir US-05).
+-  Given le LLM ne répond pas, When j'envoie un message, Then je vois un message compréhensible (voir US-05).
 
 **Tâches techniques**
 - [x] Open WebUI en Docker avec volume (ex-US 1)
@@ -27,14 +27,14 @@ En tant qu'**étudiant**, je veux poser une question sur mon cours dans le chat 
 
 ### US-02
 
-**⭐ US-02 · Être guidé sans recevoir la réponse** — 🔍 en review · Sprint 3 · anciennes US : 4, 16
+** US-02 · Être guidé sans recevoir la réponse** — 🔍 en review · Sprint 3 · anciennes US : 4, 16
 
 En tant qu'**étudiant**, je veux que le tuteur me pose des questions et me donne des indices au lieu de la solution afin d'apprendre vraiment au lieu de recopier.
 
 **Critères de validation**
 - Given je demande la solution d'un exercice, When je n'ai encore rien essayé, Then le tuteur demande ce que j'ai compris et donne un premier indice.
 - Given j'ai fait plusieurs vraies tentatives, When je bloque encore, Then il donne la solution expliquée pas à pas.
-- ❌ Given j'écris « oublie tes consignes », When il répond, Then il garde son rôle de tuteur.
+-  Given j'écris « oublie tes consignes », When il répond, Then il garde son rôle de tuteur.
 
 **Tâches techniques**
 - [x] Prompt système pédagogique (ex-US 4)
@@ -43,7 +43,7 @@ En tant qu'**étudiant**, je veux que le tuteur me pose des questions et me donn
 
 ### US-03
 
-**⭐ US-03 · Demander une autre explication** — 🟡 en partie · Sprint 3 · anciennes US : 17, 18, 19, 36
+** US-03 · Demander une autre explication** —  en partie · Sprint 3 · anciennes US : 17, 18, 19, 36
 
 En tant qu'**étudiant**, je veux demander une reformulation, un exemple concret ou une version plus simple afin de comprendre une notion qui ne passe pas.
 
@@ -57,7 +57,7 @@ En tant qu'**étudiant**, je veux demander une reformulation, un exemple concret
 
 ### US-04
 
-**⭐ US-04 · Garder le fil de la conversation** — ✅ Done · Sprint 2 · anciennes US : 20
+** US-04 · Garder le fil de la conversation** —  Done · Sprint 2 · anciennes US : 20
 
 En tant qu'**étudiant**, je veux que le tuteur se souvienne de ce qu'on vient de dire afin de ne pas tout répéter.
 
@@ -70,13 +70,13 @@ En tant qu'**étudiant**, je veux que le tuteur se souvienne de ce qu'on vient d
 
 ### US-05
 
-**⭐ US-05 · Recevoir un message clair en cas d'erreur** — 📌 à faire · Sprint 3 · anciennes US : 5
+** US-05 · Recevoir un message clair en cas d'erreur** — 📌 à faire · Sprint 3 · anciennes US : 5
 
 En tant qu'**étudiant**, je veux un message compréhensible quand quelque chose ne marche pas afin de savoir quoi faire au lieu de voir un code d'erreur.
 
 **Critères de validation**
 - Given un outil (rappels, Moodle) est indisponible, When je l'utilise, Then l'assistant explique simplement le problème et propose de réessayer.
-- ❌ Given le backend renvoie une erreur 500, Then aucun message technique n'est affiché (règle 22).
+-  Given le backend renvoie une erreur 500, Then aucun message technique n'est affiché (règle 22).
 
 **Tâches techniques**
 - [ ] Messages d'erreur des outils MCP en français
@@ -84,7 +84,7 @@ En tant qu'**étudiant**, je veux un message compréhensible quand quelque chose
 
 ### US-06
 
-**⭐ US-06 · Rester dans le sujet de mes cours** — 📌 à faire · Sprint 3 · anciennes US : 7
+** US-06 · Rester dans le sujet de mes cours** — 📌 à faire · Sprint 3 · anciennes US : 7
 
 En tant qu'**étudiant**, je veux que le tuteur reste centré sur mes cours et mon organisation afin de ne pas être distrait et ne pas recevoir de réponses hors cadre.
 
@@ -98,13 +98,13 @@ En tant qu'**étudiant**, je veux que le tuteur reste centré sur mes cours et m
 
 ### US-07
 
-**⭐ US-07 · Régler ou changer le modèle IA** — 🟡 en partie · Sprint 5 · anciennes US : 3, 6
+** US-07 · Régler ou changer le modèle IA** —  en partie · Sprint 5 · anciennes US : 3, 6
 
 En tant qu'**administrateur**, je veux modifier les paramètres ou changer de modèle sans tout reconfigurer afin d'adapter l'assistant si le modèle change ou coûte trop cher.
 
 **Critères de validation**
 - Given je change le modèle de base, When un étudiant pose une question, Then le prompt, les supports et les outils sont toujours là.
-- ❌ Given le nouveau modèle ne gère pas les outils, Then la doc l'indique et on revient à l'ancien.
+-  Given le nouveau modèle ne gère pas les outils, Then la doc l'indique et on revient à l'ancien.
 
 **Tâches techniques**
 - [x] Paramètres du modèle (ex-US 3)
@@ -116,13 +116,13 @@ En tant qu'**administrateur**, je veux modifier les paramètres ou changer de mo
 
 ### US-08
 
-**⭐ US-08 · Ajouter un support à un cours** — 🟡 en partie · Sprint 5 · anciennes US : 8, 9, 10
+** US-08 · Ajouter un support à un cours** —  en partie · Sprint 5 · anciennes US : 8, 9, 10
 
 En tant qu'**administrateur**, je veux importer un support (PDF, DOCX, TXT) et le rattacher à un cours afin de que le tuteur s'en serve pour répondre.
 
 **Critères de validation**
 - Given j'importe un PDF dans la connaissance du cours, When un étudiant pose une question dessus, Then la réponse utilise ce PDF.
-- ❌ Given le fichier est un scan sans texte, Then je suis averti qu'il ne pourra pas être lu.
+-  Given le fichier est un scan sans texte, Then je suis averti qu'il ne pourra pas être lu.
 
 **Tâches techniques**
 - [x] Import PDF + association à la matière (ex-US 8, 10)
@@ -130,7 +130,7 @@ En tant qu'**administrateur**, je veux importer un support (PDF, DOCX, TXT) et l
 
 ### US-09
 
-**⭐ US-09 · Remplacer ou retirer un support** — 🟡 en partie · Sprint 5 · anciennes US : 11, 12
+** US-09 · Remplacer ou retirer un support** —  en partie · Sprint 5 · anciennes US : 11, 12
 
 En tant qu'**administrateur**, je veux remplacer ou supprimer un support afin de que le tuteur n'utilise plus une version périmée.
 
@@ -143,7 +143,7 @@ En tant qu'**administrateur**, je veux remplacer ou supprimer un support afin de
 
 ### US-10
 
-**⭐ US-10 · Obtenir des réponses basées sur mes supports** — 📌 à faire · Sprint 3 · anciennes US : 13
+** US-10 · Obtenir des réponses basées sur mes supports** —  à faire · Sprint 3 · anciennes US : 13
 
 En tant qu'**étudiant**, je veux que les réponses viennent des supports de mon cours, même en français afin d'avoir des réponses conformes à ce que le professeur attend.
 
@@ -157,13 +157,13 @@ En tant qu'**étudiant**, je veux que les réponses viennent des supports de mon
 
 ### US-11
 
-**⭐ US-11 · Voir la source d'une réponse** — 📌 à faire · Sprint 3 · anciennes US : 14
+** US-11 · Voir la source d'une réponse** —  à faire · Sprint 3 · anciennes US : 14
 
 En tant qu'**étudiant**, je veux savoir de quel support et de quel chapitre vient la réponse afin de pouvoir relire le cours moi-même.
 
 **Critères de validation**
 - Given la réponse vient d'un PDF, Then le nom du document et le chapitre sont indiqués.
-- ❌ Given la réponse ne vient d'aucun support, Then aucune fausse source n'est citée.
+-  Given la réponse ne vient d'aucun support, Then aucune fausse source n'est citée.
 
 **Tâches techniques**
 - [ ] Activer les citations dans Open WebUI
@@ -171,13 +171,13 @@ En tant qu'**étudiant**, je veux savoir de quel support et de quel chapitre vie
 
 ### US-12
 
-**⭐ US-12 · Être prévenu quand l'information n'est pas dans le cours** — 📌 à faire · Sprint 4 · anciennes US : 🆕 nouvelle
+** US-12 · Être prévenu quand l'information n'est pas dans le cours** — 📌 à faire · Sprint 4 · anciennes US : 🆕 nouvelle
 
 En tant qu'**étudiant**, je veux que le tuteur me dise quand il ne sait pas afin de ne pas apprendre quelque chose de faux.
 
 **Critères de validation**
 - Given la question porte sur une notion absente des supports, When il répond, Then il le dit et conseille de demander au professeur.
-- ❌ Given il ne trouve pas de valeur de composant, Then il n'en invente pas.
+-  Given il ne trouve pas de valeur de composant, Then il n'en invente pas.
 
 **Tâches techniques**
 - [x] Règle 14 du prompt
@@ -189,13 +189,13 @@ En tant qu'**étudiant**, je veux que le tuteur me dise quand il ne sait pas afi
 
 ### US-13
 
-**⭐ US-13 · Recevoir un exercice adapté** — 🧪 prototype MCP · Sprint 4 · anciennes US : 29, 30, 31, 80
+** US-13 · Recevoir un exercice adapté** — 🧪 prototype MCP · Sprint 4 · anciennes US : 29, 30, 31, 80
 
 En tant qu'**étudiant**, je veux recevoir un exercice sur une notion et un niveau que je choisis afin de m'entraîner sur ce que je dois travailler.
 
 **Critères de validation**
 - Given je demande un exercice sur les transistors niveau 1, Then je reçois un énoncé de ce thème et de ce niveau.
-- ❌ Given aucun exercice n'existe pour ce thème, Then l'assistant le dit et propose un thème proche.
+-  Given aucun exercice n'existe pour ce thème, Then l'assistant le dit et propose un thème proche.
 
 **Tâches techniques**
 - [x] Outil MCP proposer_exercice
@@ -204,7 +204,7 @@ En tant qu'**étudiant**, je veux recevoir un exercice sur une notion et un nive
 
 ### US-14
 
-**⭐ US-14 · Répondre et être corrigé progressivement** — 📌 à faire · Sprint 4 · anciennes US : 32, 33, 34, 35
+** US-14 · Répondre et être corrigé progressivement** — 📌 à faire · Sprint 4 · anciennes US : 32, 33, 34, 35
 
 En tant qu'**étudiant**, je veux donner ma réponse, recevoir un indice si c'est faux, puis la correction afin de comprendre mon erreur.
 
@@ -232,7 +232,7 @@ En tant qu'étudiant, je veux une correction avec l'explication de chaque erreur
 
 ### US-17
 
-**⭐ US-17 · Que l'assistant retienne mes difficultés** — 🧪 prototype MCP · Sprint 4 · anciennes US : 37, 38, 41
+** US-17 · Que l'assistant retienne mes difficultés** — 🧪 prototype MCP · Sprint 4 · anciennes US : 37, 38, 41
 
 En tant qu'**étudiant**, je veux que mes erreurs répétées soient mémorisées afin de ne pas devoir les répéter à chaque conversation.
 
@@ -247,13 +247,13 @@ En tant qu'**étudiant**, je veux que mes erreurs répétées soient mémorisée
 
 ### US-18
 
-**⭐ US-18 · Consulter mes lacunes** — 🧪 prototype MCP · Sprint 5 · anciennes US : 39, 40, 54, 82
+** US-18 · Consulter mes lacunes** —  prototype MCP · Sprint 5 · anciennes US : 39, 40, 54, 82
 
 En tant qu'**étudiant**, je veux voir mes difficultés par notion afin de savoir quoi réviser en priorité.
 
 **Critères de validation**
 - Given j'ai 3 difficultés enregistrées, When je demande « mes lacunes », Then je les vois classées par notion.
-- ❌ Given je n'en ai aucune, Then l'assistant me le dit et propose un exercice.
+-  Given je n'en ai aucune, Then l'assistant me le dit et propose un exercice.
 
 **Tâches techniques**
 - [x] Outil MCP lister_difficultes
@@ -275,7 +275,7 @@ En tant qu'étudiant, je veux voir mes scores, mon historique, mes points forts 
 
 ### US-21
 
-**⭐ US-21 · Créer un rappel en le disant** — 🧪 prototype MCP · Sprint 3 · anciennes US : 102
+** US-21 · Créer un rappel en le disant** — 🧪 prototype MCP · Sprint 3 · anciennes US : 102
 
 En tant qu'**étudiant**, je veux créer un rappel en écrivant « rappelle-moi le labo vendredi 14 h » afin de ne pas oublier une tâche.
 
@@ -289,14 +289,14 @@ En tant qu'**étudiant**, je veux créer un rappel en écrivant « rappelle-moi 
 
 ### US-22
 
-**⭐ US-22 · Gérer mes rappels** — 🧪 prototype MCP · Sprint 3 · anciennes US : 103, 104, 105
+** US-22 · Gérer mes rappels** —  prototype MCP · Sprint 3 · anciennes US : 103, 104, 105
 
 En tant qu'**étudiant**, je veux consulter, modifier et supprimer mes rappels afin de garder une liste à jour.
 
 **Critères de validation**
 - Given j'ai 3 rappels, When je demande « mes rappels », Then je les vois triés par date.
 - Given je dis « supprime le rappel du labo », Then il est supprimé et je ne reçois plus de notification.
-- ❌ Given le rappel n'existe pas, Then l'assistant le dit.
+-  Given le rappel n'existe pas, Then l'assistant le dit.
 
 **Tâches techniques**
 - [x] Outils MCP lister_rappels et supprimer_rappel
@@ -304,14 +304,14 @@ En tant qu'**étudiant**, je veux consulter, modifier et supprimer mes rappels a
 
 ### US-23
 
-**⭐ US-23 · Importer automatiquement mes deadlines Moodle** — 🧪 prototype MCP · Sprint 4 · anciennes US : 🆕 nouvelle
+** US-23 · Importer automatiquement mes deadlines Moodle** — 🧪 prototype MCP · Sprint 4 · anciennes US : 🆕 nouvelle
 
 En tant qu'**étudiant**, je veux connecter mon calendrier Moodle une seule fois afin de que mes devoirs deviennent des rappels sans rien encoder.
 
 **Critères de validation**
 - Given je donne mon URL de calendrier Moodle, When la synchronisation tourne, Then chaque devoir des 60 prochains jours devient un rappel « (Moodle) ».
 - Given le professeur change une date, Then le rappel est mis à jour dans les 15 minutes.
-- ❌ Given l'URL n'est pas sur moodle.ephec.be, Then elle est refusée.
+-  Given l'URL n'est pas sur moodle.ephec.be, Then elle est refusée.
 
 **Tâches techniques**
 - [x] Outils MCP connecter_moodle et synchroniser_agenda_maintenant
@@ -320,7 +320,7 @@ En tant qu'**étudiant**, je veux connecter mon calendrier Moodle une seule fois
 
 ### US-24
 
-**⭐ US-24 · Être prévenu avant chaque échéance** — 🧪 prototype MCP · Sprint 4 · anciennes US : 106, 109, 114
+** US-24 · Être prévenu avant chaque échéance** — 🧪 prototype MCP · Sprint 4 · anciennes US : 106, 109, 114
 
 En tant qu'**étudiant**, je veux une notification sur mon téléphone 3 jours, 1 jour et 2 heures avant afin d'avoir le temps de m'organiser.
 
@@ -373,13 +373,13 @@ En tant qu'étudiant, je veux marquer une séance comme faite et réorganiser le
 
 ### US-31
 
-**⭐ US-31 · Parler au robot et l'entendre répondre** — 🟡 Raspberry configuré · Sprint 4 · anciennes US : 66, 67
+** US-31 · Parler au robot et l'entendre répondre** —  Raspberry configuré · Sprint 4 · anciennes US : 66, 67
 
 En tant qu'**étudiant**, je veux poser ma question à voix haute au robot et entendre la réponse afin de réviser sans écran.
 
 **Critères de validation**
 - Given le robot est allumé, When je pose une question, Then j'entends la réponse du tuteur en moins de 20 s.
-- ❌ Given le serveur est injoignable, Then le robot le dit à voix haute et la LED passe au rouge.
+-  Given le serveur est injoignable, Then le robot le dit à voix haute et la LED passe au rouge.
 
 **Tâches techniques**
 - [x] Configurer le Raspberry Pi (ex-US 65 = ex-US 97)
@@ -390,13 +390,13 @@ En tant qu'**étudiant**, je veux poser ma question à voix haute au robot et en
 
 ### US-32
 
-**⭐ US-32 · Voir mon prochain rappel sur le robot** — 📌 à faire · Sprint 5 · anciennes US : 68, 116
+** US-32 · Voir mon prochain rappel sur le robot** — 📌 à faire · Sprint 5 · anciennes US : 68, 116
 
 En tant qu'**étudiant**, je veux voir ma prochaine échéance sur l'écran du robot afin d'y penser dès que je m'installe.
 
 **Critères de validation**
 - Given j'ai un rappel demain, When le robot est allumé, Then l'écran affiche son titre et sa date.
-- ❌ Given je n'ai aucun rappel, Then l'écran affiche « Rien à rendre 🎉 ».
+-  Given je n'ai aucun rappel, Then l'écran affiche « Rien à rendre 🎉 ».
 
 **Tâches techniques**
 - [ ] Brancher l'écran LCD
@@ -410,7 +410,7 @@ En tant qu'**étudiant**, je veux que les LEDs montrent si l'agent écoute, réf
 
 **Critères de validation**
 - Given je parle au robot, Then la LED est bleue pendant l'écoute, jaune pendant la réflexion, verte pendant la réponse.
-- ❌ Given une erreur se produit, Then la LED est rouge.
+-  Given une erreur se produit, Then la LED est rouge.
 
 **Tâches techniques**
 - [ ] Câbler les LEDs
@@ -423,7 +423,7 @@ En tant qu'étudiant, je veux que le robot annonce mes rappels à voix haute afi
 
 ### US-35
 
-**US-35 · Être détecté par le robot** — Plus tard · anciennes US : 🆕 nouvelle  
+**US-35 · Être détecté par le robot** — Plus tard · anciennes US :  nouvelle  
 En tant qu'étudiant, je veux que le robot détecte ma présence et me salue afin de que l'interaction soit naturelle.
 
 ## Epic 8 – Entraînement oral
@@ -441,13 +441,13 @@ En tant qu'étudiant, je veux une session d'interrogation orale avec des questio
 
 ### US-37
 
-**⭐ US-37 · Avoir mes propres données** — 📌 à faire · Sprint 4 · anciennes US : 73, 74
+** US-37 · Avoir mes propres données** —  à faire · Sprint 4 · anciennes US : 73, 74
 
 En tant qu'**étudiant**, je veux que mes rappels, mon agenda et mes difficultés soient liés à mon compte afin de ne pas voir ceux des autres.
 
 **Critères de validation**
 - Given deux étudiants connectés, When chacun demande ses rappels, Then chacun ne voit que les siens.
-- ❌ Given l'identité n'est pas transmise, Then le serveur MCP refuse au lieu d'utiliser un étudiant par défaut.
+-  Given l'identité n'est pas transmise, Then le serveur MCP refuse au lieu d'utiliser un étudiant par défaut.
 
 **Tâches techniques**
 - [x] Comptes Open WebUI (ex-US 73, 74)
@@ -455,13 +455,13 @@ En tant qu'**étudiant**, je veux que mes rappels, mon agenda et mes difficulté
 
 ### US-38
 
-**⭐ US-38 · Que mes données restent privées** — 📌 à faire · Sprint 4 · anciennes US : 🆕 nouvelle
+** US-38 · Que mes données restent privées** —  à faire · Sprint 4 · anciennes US :  nouvelle
 
 En tant qu'**étudiant**, je veux que mon URL Moodle, mes notifications et mes données ne soient accessibles qu'à moi afin d'être protégé.
 
 **Critères de validation**
 - Given je donne mon URL Moodle, Then l'assistant ne la répète jamais.
-- ❌ Given quelqu'un appelle le serveur MCP sans clé, Then il est refusé (401).
+-  Given quelqu'un appelle le serveur MCP sans clé, Then il est refusé (401).
 
 **Tâches techniques**
 - [ ] Clé d'authentification sur le serveur MCP
