@@ -19,7 +19,6 @@ Un étudiant jongle entre plusieurs cours, des dizaines de deadlines sur Moodle 
 | Dans le MVP | Plus tard (si le temps le permet) |
 |---|---|
 | Chat pédagogique dans Open WebUI | Examens blancs complets |
-| Un cours pilote avec ses supports (RAG) | Plusieurs cours, avec un profil par cours |
 | Rappels manuels + import Moodle + notification | Planning de révision adaptatif |
 | Exercices et mémorisation des difficultés (outils MCP) | Tableau de bord de progression |
 | Robot : écoute, réponse vocale, affichage d'un rappel | Détection de présence, mouvements |***
