@@ -27,7 +27,7 @@
 
 **Pourquoi trois secrets ?** Si l'un fuit, les autres protègent encore. Le backend refuse de démarrer si un secret manque, est trop court ou est identique à un autre.
 
-Les secrets sont dans des fichiers `.env` **jamais commités** (`.env.example` montre le format).
+Les secrets sont dans des fichiers `.env` **jamais commités**.
 
 ## Liens signés (dashboard, atelier électronique)
 
