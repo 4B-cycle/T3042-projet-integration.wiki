@@ -1,6 +1,6 @@
 # AI Student Assistant — Wiki
 
-**Projet d'intégration EPHEC 2026-2027 · Groupe G5 – Assistant IA**
+**Projet d'intégration EPHEC 2026-2027 · Groupe 5 – Assistant IA**
 
 Un assistant IA qui aide l'étudiant à apprendre (mode professeur, exercices, atelier de schémas électroniques) et à s'organiser (rappels Moodle sur le téléphone), avec une station Raspberry Pi comme interface vocale.
 
