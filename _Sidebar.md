@@ -25,3 +25,4 @@
 
 **Autres pages**
 - [[Partie 3 Backlog|Wiki]]
+- [[Preuve méthode Scrum Victor Somers]]
