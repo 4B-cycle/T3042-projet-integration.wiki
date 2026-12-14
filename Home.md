@@ -8,11 +8,11 @@ Un assistant IA qui aide l'étudiant à apprendre (mode professeur, exercices, a
 
 | Je veux… | Page |
 |---|---|
-| Comprendre le projet en 2 minutes | [[Présentation du projet|Présentation-du-projet]] |
-| Voir le backlog et l'avancement | [GitHub Project](https://github.com/users/4B-cycle/projects/1) · [[User Stories|User-Stories]] |
+| Comprendre le projet en 2 minutes | [[Présentation du projet]] |
+| Voir le backlog et l'avancement | [GitHub Project](https://github.com/users/4B-cycle/projects/1) · [[User-Stories]] |
 | Savoir ce qui a été fait à chaque sprint | [[Sprints]] |
-| Comprendre l'architecture et les choix | [[Architecture]] · [[Choix techniques|Choix-techniques]] · [[Sécurité|Securite]] |
-| Installer et tester | [[Installation et utilisation|Installation-et-utilisation]] · [[Tests]] |
-| Découvrir la station | [[Station Raspberry Pi|Station-Raspberry-Pi]] |
-| Découvrir l'atelier de schémas | [[Atelier électronique|Atelier-electronique]] |
+| Comprendre l'architecture et les choix | [[Architecture]] · [[Choix-techniques]] · [[Securite]] |
+| Installer et tester | [[Installation-et-utilisation]] · [[Tests]] |
+| Découvrir la station | [[Station-Raspberry-Pi]] |
+| Découvrir l'atelier de schémas | [[Atelier-electronique]] |
 | Savoir qui fait quoi | [[Équipe]] |
