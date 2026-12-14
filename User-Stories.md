@@ -49,7 +49,7 @@ En tant qu'**étudiant**, je veux demander une reformulation, un exemple concret
 
 **Critères de validation**
 - Given le tuteur vient d'expliquer, When j'écris « plus simple » ou « un exemple », Then il réexplique autrement, avec une comparaison du quotidien.
-- ❌ Given je demande « encore » sans contexte, When il n'y a pas d'explication avant, Then il me demande de préciser.
+- Cas refusé : Given je demande « encore » sans contexte, When il n'y a pas d'explication avant, Then il me demande de préciser.
 
 **Tâches techniques**
 - [x] Règles 9-12 du prompt
@@ -63,7 +63,7 @@ En tant qu'**étudiant**, je veux que le tuteur se souvienne de ce qu'on vient d
 
 **Critères de validation**
 - Given j'ai parlé de la diode Zener, When j'écris « et en polarisation inverse ? », Then il comprend que je parle de la Zener.
-- ❌ Given je démarre une nouvelle conversation, Then l'ancienne n'influence pas les réponses.
+- Cas refusé : Given je démarre une nouvelle conversation, Then l'ancienne n'influence pas les réponses.
 
 **Tâches techniques**
 - [x] Historique géré par Open WebUI
@@ -171,7 +171,7 @@ En tant qu'**étudiant**, je veux savoir de quel support et de quel chapitre vie
 
 ### US-12
 
-** US-12 · Être prévenu quand l'information n'est pas dans le cours** — 📌 à faire · Sprint 4 · anciennes US : 🆕 nouvelle
+** US-12 · Être prévenu quand l'information n'est pas dans le cours** — à faire · Sprint 4 · anciennes US : 🆕 nouvelle
 
 En tant qu'**étudiant**, je veux que le tuteur me dise quand il ne sait pas afin de ne pas apprendre quelque chose de faux.
 
@@ -189,7 +189,7 @@ En tant qu'**étudiant**, je veux que le tuteur me dise quand il ne sait pas afi
 
 ### US-13
 
-** US-13 · Recevoir un exercice adapté** — 🧪 prototype MCP · Sprint 4 · anciennes US : 29, 30, 31, 80
+** US-13 · Recevoir un exercice adapté** — prototype MCP · Sprint 4 · anciennes US : 29, 30, 31, 80
 
 En tant qu'**étudiant**, je veux recevoir un exercice sur une notion et un niveau que je choisis afin de m'entraîner sur ce que je dois travailler.
 
@@ -281,7 +281,7 @@ En tant qu'**étudiant**, je veux créer un rappel en écrivant « rappelle-moi 
 
 **Critères de validation**
 - Given nous sommes le 29/10, When j'écris « rappelle-moi le labo demain 14 h », Then un rappel est créé pour le 30/10 à 14:00.
-- ❌ Given la date est déjà passée, Then l'assistant me le signale et ne crée rien.
+- Cas refusé : Given la date est déjà passée, Then l'assistant me le signale et ne crée rien.
 
 **Tâches techniques**
 - [x] Outil MCP creer_rappel
@@ -396,7 +396,7 @@ En tant qu'**étudiant**, je veux voir ma prochaine échéance sur l'écran du r
 
 **Critères de validation**
 - Given j'ai un rappel demain, When le robot est allumé, Then l'écran affiche son titre et sa date.
--  Given je n'ai aucun rappel, Then l'écran affiche « Rien à rendre 🎉 ».
+-  Given je n'ai aucun rappel, Then l'écran affiche « Rien à rendre ».
 
 **Tâches techniques**
 - [ ] Brancher l'écran LCD
@@ -404,7 +404,7 @@ En tant qu'**étudiant**, je veux voir ma prochaine échéance sur l'écran du r
 
 ### US-33
 
-**⭐ US-33 · Voir l'état de l'agent avec les LEDs** —  à faire · Sprint 5 · anciennes US :  nouvelle
+**US-33 · Voir l'état de l'agent avec les LEDs** —  à faire · Sprint 5 · anciennes US :  nouvelle
 
 En tant qu'**étudiant**, je veux que les LEDs montrent si l'agent écoute, réfléchit, parle ou a une erreur afin de savoir quand parler.
 

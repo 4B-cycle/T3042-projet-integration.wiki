@@ -15,8 +15,13 @@
 **3. Technique**
 - [[Architecture]]
 - [[Choix techniques|Choix-techniques]]
+- [[Sécurité|Securite]]
 - [[Installation et utilisation|Installation-et-utilisation]]
 - [[Tests]]
+
+**4. Fonctionnalités**
+- [[Station Raspberry Pi|Station-Raspberry-Pi]]
+- [[Atelier électronique|Atelier-electronique]]
 
 **Autres pages**
 - [[Partie 3 Backlog|Wiki]]

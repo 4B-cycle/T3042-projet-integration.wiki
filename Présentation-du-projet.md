@@ -16,12 +16,20 @@ Un étudiant jongle entre plusieurs cours, des dizaines de deadlines sur Moodle 
 
 ## Périmètre (MVP pour la fin du quadrimestre)
 
-| Dans le MVP | Plus tard (si le temps le permet) |
+| Dans le MVP | État au 14/12 |
 |---|---|
-| Chat pédagogique dans Open WebUI | Examens blancs complets |
-| Rappels manuels + import Moodle + notification | Planning de révision adaptatif |
-| Exercices et mémorisation des difficultés (outils MCP) | Tableau de bord de progression |
-| Robot : écoute, réponse vocale, affichage d'un rappel | Détection de présence, mouvements |***
+| Chat pédagogique dans Open WebUI | Fait |
+| Rappels manuels + import Moodle + notification | Fait |
+| Exercices et mémorisation des difficultés (outils MCP) | Fait |
+| Station : écoute, réponse vocale, écran, LEDs | Fait (`demo4.py`) |
+| Tableau de bord de progression | Fait |
+| Exercices de schémas électroniques corrigés | En cours (branche `schema-electro`) |
+
+| Plus tard (si le temps le permet) |
+|---|
+| Examens blancs complets |
+| Planning de révision adaptatif |
+| Mouvements de la station |
 
 ## Fonctionnalités par epic
 

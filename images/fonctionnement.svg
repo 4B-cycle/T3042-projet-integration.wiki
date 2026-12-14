@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1620" height="900" viewBox="0 0 1620 900" role="img" aria-label="Fonctionnement d'AI Student Assistant : l'étudiant passe par Caddy et Open WebUI, qui interroge le LLM Mistral et appelle le serveur MCP ; le MCP utilise le backend et PostgreSQL, lit Moodle et envoie des notifications ntfy ; le backend donne des liens vers l'atelier électronique et le dashboard.">
+  <defs>
+    <marker id="fleche" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#14213D"/>
+    </marker>
+    <style>
+      .boite { fill: #FBFBF8; stroke: #14213D; stroke-width: 3; }
+      .nous { fill: #FFF3E8; stroke: #B5541A; stroke-width: 3; }
+      .titre { font: 700 24px Arial, sans-serif; fill: #14213D; }
+      .texte { font: 18px Arial, sans-serif; fill: #4A5568; }
+      .lien { stroke: #14213D; stroke-width: 2.5; fill: none; marker-end: url(#fleche); }
+      .double { marker-start: url(#fleche); }
+      .etiquette { font: italic 16px Arial, sans-serif; fill: #14213D; }
+    </style>
+  </defs>
+
+  <rect width="1620" height="900" fill="#F7F5EF"/>
+  <text x="60" y="62" style="font: 700 34px Arial, sans-serif; fill: #14213D">AI Student Assistant : comment ça marche</text>
+  <rect x="1060" y="36" width="26" height="26" rx="4" class="nous"/>
+  <text x="1096" y="56" class="texte">développé par le groupe</text>
+  <rect x="1330" y="36" width="26" height="26" rx="4" class="boite"/>
+  <text x="1366" y="56" class="texte">outil existant</text>
+
+  <!-- Utilisateurs -->
+  <rect x="60" y="130" width="250" height="100" rx="14" class="boite"/>
+  <text x="80" y="172" class="titre">Étudiant</text>
+  <text x="80" y="202" class="texte">dans son navigateur</text>
+
+  <rect x="60" y="280" width="250" height="110" rx="14" class="nous"/>
+  <text x="80" y="322" class="titre">Station</text>
+  <text x="80" y="350" class="texte">Raspberry Pi : voix,</text>
+  <text x="80" y="374" class="texte">écran, LED, boutons</text>
+
+  <!-- Caddy -->
+  <rect x="390" y="200" width="200" height="100" rx="14" class="boite"/>
+  <text x="410" y="242" class="titre">Caddy</text>
+  <text x="410" y="272" class="texte">HTTPS (port 3443)</text>
+
+  <!-- Open WebUI -->
+  <rect x="670" y="170" width="320" height="160" rx="14" class="boite"/>
+  <text x="690" y="212" class="titre">Open WebUI</text>
+  <text x="690" y="242" class="texte">le chat et les cours (RAG)</text>
+  <text x="690" y="266" class="texte">modèle « Assistant Etudiant »</text>
+  <text x="690" y="290" class="texte">en mode professeur</text>
+
+  <!-- Mistral -->
+  <rect x="1110" y="200" width="250" height="100" rx="14" class="boite"/>
+  <text x="1130" y="242" class="titre">Mistral Small</text>
+  <text x="1130" y="272" class="texte">le LLM, sur Azure</text>
+
+  <!-- MCP -->
+  <rect x="670" y="440" width="320" height="140" rx="14" class="nous"/>
+  <text x="690" y="482" class="titre">Serveur MCP</text>
+  <text x="690" y="512" class="texte">16 outils en Python : rappels,</text>
+  <text x="690" y="536" class="texte">exercices, progression,</text>
+  <text x="690" y="560" class="texte">atelier, boucle (15 min)</text>
+
+  <!-- Moodle / ntfy / téléphone -->
+  <rect x="1110" y="420" width="250" height="80" rx="14" class="boite"/>
+  <text x="1130" y="456" class="titre">Moodle EPHEC</text>
+  <text x="1130" y="482" class="texte">ses deadlines</text>
+
+  <rect x="1110" y="530" width="250" height="80" rx="14" class="boite"/>
+  <text x="1130" y="566" class="titre">ntfy</text>
+  <text x="1130" y="592" class="texte">72 h, 24 h, 2 h avant</text>
+
+  <rect x="1400" y="530" width="180" height="80" rx="14" class="boite"/>
+  <text x="1416" y="566" class="titre">Téléphone</text>
+  <text x="1416" y="592" class="texte">notification</text>
+
+  <!-- Backend -->
+  <rect x="670" y="690" width="320" height="140" rx="14" class="nous"/>
+  <text x="690" y="732" class="titre">Backend API</text>
+  <text x="690" y="762" class="texte">Fastify + Prisma, 25 routes</text>
+  <text x="690" y="786" class="texte">vérifie qui est l'étudiant</text>
+  <text x="690" y="810" class="texte">corrige les schémas</text>
+
+  <!-- PostgreSQL -->
+  <rect x="1110" y="720" width="250" height="80" rx="14" class="boite"/>
+  <text x="1130" y="756" class="titre">PostgreSQL</text>
+  <text x="1130" y="782" class="texte">les données (11 tables)</text>
+
+  <!-- Atelier / dashboard -->
+  <rect x="60" y="690" width="290" height="140" rx="14" class="nous"/>
+  <text x="80" y="732" class="titre">Pages web</text>
+  <text x="80" y="762" class="texte">atelier électronique :</text>
+  <text x="80" y="786" class="texte">câbler un circuit corrigé ;</text>
+  <text x="80" y="810" class="texte">dashboard de progression</text>
+
+  <!-- Flèches -->
+  <path d="M310,190 L386,235" class="lien"/>
+  <path d="M310,330 L386,270" class="lien"/>
+  <path d="M590,250 L666,250" class="lien"/>
+
+  <path d="M994,250 L1106,250" class="lien double"/>
+  <text x="1000" y="238" class="etiquette">question</text>
+
+  <path d="M830,334 L830,436" class="lien double"/>
+  <text x="845" y="380" class="etiquette">appel d'outil</text>
+  <text x="845" y="402" class="etiquette">+ identité (JWT)</text>
+
+  <path d="M994,480 L1106,462" class="lien"/>
+  <text x="1010" y="456" class="etiquette">lit</text>
+  <path d="M994,545 L1106,565" class="lien"/>
+  <text x="1010" y="580" class="etiquette">envoie</text>
+  <path d="M1360,570 L1396,570" class="lien"/>
+
+  <path d="M830,584 L830,686" class="lien double"/>
+  <text x="845" y="630" class="etiquette">HTTP + jeton</text>
+  <text x="845" y="652" class="etiquette">+ identité</text>
+
+  <path d="M994,760 L1106,760" class="lien double"/>
+
+  <path d="M666,760 L354,760" class="lien"/>
+  <text x="400" y="746" class="etiquette">lien signé (30 min)</text>
+  <text x="400" y="790" class="etiquette">donné dans le chat</text>
+</svg>
