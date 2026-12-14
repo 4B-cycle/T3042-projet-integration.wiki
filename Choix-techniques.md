@@ -16,7 +16,7 @@ Pour chaque choix, on note le pourquoi et les alternatives écartées.
 | 8 | **Paliers 72 h / 24 h / 2 h** | Un message par tâche et par palier, sans doublon | Un seul rappel | En place (modifiable avec `RAPPEL_PALIERS_HEURES`) |
 | 9 | **Cours pilote : Électronique 1** | Supports déjà importés, prompt déjà écrit, atelier de schémas | Cours de réseau | Décidé |
 | 10 | **Embedding multilingue** pour le RAG | Le modèle par défaut (`all-MiniLM-L6-v2`) est entraîné en anglais ; nos cours sont en français | Garder celui par défaut | À valider |
-| 11 | **Identité transmise par JWT** (`ENABLE_FORWARD_USER_INFO_HEADERS`) | Sinon tous les étudiants partagent les mêmes données | Demander l'identifiant au LLM (pas sûr) | En place (voir [[Sécurité|Securite]]) |
+| 11 | **Identité transmise par JWT** (`ENABLE_FORWARD_USER_INFO_HEADERS`) | Sinon tous les étudiants partagent les mêmes données | Demander l'identifiant au LLM (pas sûr) | En place (voir [[Sécurité]]) |
 | 12 | **Caddy** pour le HTTPS | Chiffre l'accès en une ligne de configuration, certificat automatique | Nginx (plus de configuration) | En place |
-| 13 | **Correction des schémas par un évaluateur programmé** | Même circuit, même résultat, à chaque fois ; le LLM peut se tromper sur un schéma | Faire corriger par le LLM | En place (voir [[Atelier électronique|Atelier-electronique]]) |
+| 13 | **Correction des schémas par un évaluateur programmé** | Même circuit, même résultat, à chaque fois ; le LLM peut se tromper sur un schéma | Faire corriger par le LLM | En place (voir [[Atelier-electronique]]) |
 | 14 | **Liens signés et temporaires** (dashboard, atelier) | L'étudiant ouvre la page sans compte ; le lien expire | Page publique, connexion séparée | En place |
