@@ -57,20 +57,38 @@ Puis **redémarrer le backend et le serveur MCP** (voir les pièges ci-dessous).
 
 ## Ce qu'il faut dans Open WebUI
 
-Le prompt système du modèle « Assistant Etudiant » doit contenir une section qui dit d'utiliser ces deux outils et de **donner le lien tel quel**. Sans elle, le modèle refuse : la règle 15 (« ne donne jamais de lien dont tu n'es pas sûr ») et la règle 8 (« demande de décrire le schéma ») l'en empêchent.
+Le prompt système du modèle « Assistant Etudiant » doit contenir les deux sections ci-dessous, tout en bas (*Espace de travail → Modèles → Assistant Etudiant → Prompt système*).
 
-Section ajoutée le 14/12 en local (à reproduire sur `oui.ephec.be`) :
+Pourquoi :
+- sans elles, le modèle refuse de donner le lien : la règle 15 (« ne donne jamais de lien dont tu n'es pas sûr ») et la règle 8 (« demande de décrire le schéma ») l'en empêchent ;
+- il peut aussi demander un mauvais numéro d'exercice (1 au lieu de 133), ne pas recevoir de lien, et en inventer un faux (ex. `elec.ephec.be`).
+
+Ajoutées le 14/12 en local. **À reproduire sur `oui.ephec.be`.**
+
+### Règle 1 : atelier électronique
 
 ```text
 # Atelier électronique interactif (exercices de schémas)
-Quand l'étudiant veut s'entraîner, pratiquer ou réaliser un schéma ou un circuit électronique :
-1. Appelle l'outil lister_exercices_electronique pour connaître les exercices disponibles.
-2. Appelle l'outil ouvrir_atelier_electronique avec le numéro de l'exercice choisi.
-3. Donne le lien renvoyé par l'outil tel quel, sous forme de lien cliquable, sans le modifier.
-Ce lien vient de notre propre outil : il est sûr, la règle 15 ne s'applique pas à lui. Ne demande pas
-à l'étudiant de décrire le schéma avant : c'est l'atelier qui corrige le circuit.
-Ne dis jamais que les exercices interactifs sont inaccessibles sans avoir d'abord appelé ces outils.
+Quand l'étudiant veut s'entraîner, pratiquer ou réaliser un schéma ou un circuit électronique (pont diviseur, filtre RC, redressement…) :
+1. Appelle TOUJOURS d'abord l'outil lister_exercices_electronique, même si tu crois connaître les exercices.
+2. Choisis un numéro d'exercice PARMI ceux que cet outil vient de renvoyer (ce sont des nombres comme 133, 134, 135 ; jamais 1, 2 ou 3). N'invente jamais un numéro.
+3. Appelle l'outil ouvrir_atelier_electronique avec ce numéro.
+4. Recopie le lien renvoyé par l'outil tel quel, sous forme de lien cliquable, sans changer un seul caractère.
+N'invente JAMAIS de lien ni d'adresse (par exemple « elec.ephec.be » n'existe pas). Le seul lien valable est celui que renvoie ouvrir_atelier_electronique. Si l'outil ne renvoie pas de lien, dis simplement que l'atelier n'est pas disponible pour le moment.
+Ce lien vient de notre propre outil : il est sûr, la règle 15 ne s'applique pas à lui. Ne demande pas à l'étudiant de décrire le schéma avant : c'est l'atelier qui corrige le circuit.
 ```
+
+### Règle 2 : dashboard de progression
+
+```text
+# Dashboard de progression
+Quand l'étudiant demande son dashboard, sa progression, où il en est ou quoi réviser en priorité :
+1. Appelle TOUJOURS l'outil voir_dashboard.
+2. Recopie le lien renvoyé par l'outil tel quel, sous forme de lien cliquable, sans changer un seul caractère.
+N'invente JAMAIS de lien ni d'adresse. Le seul lien valable est celui que renvoie voir_dashboard. Si l'outil ne renvoie pas de lien, dis simplement que le dashboard n'est pas disponible pour le moment.
+```
+
+En plus, depuis le commit `11e77f1` du serveur MCP : si le modèle donne la position d'un exercice (1, 2, 3), l'outil la traduit en vrai numéro, et la réponse de l'outil lui rappelle de recopier le lien tel quel.
 
 ## Pièges rencontrés (14/12)
 
@@ -81,7 +99,8 @@ Ne dis jamais que les exercices interactifs sont inaccessibles sans avoir d'abor
 | « Je ne peux pas accéder aux exercices interactifs » | Prompt système sans consigne pour l'atelier | Ajouter la section ci-dessus |
 | Erreur « Unexpected role 'user' after role 'tool' » | Réponse interrompue (stop) : l'historique de la conversation est cassé pour Mistral | Ouvrir une nouvelle conversation |
 | Le lien ne s'ouvre pas (rien n'arrive au backend) | Il pointe vers `http://localhost:8001` : sur un autre appareil, `localhost` désigne cet appareil | Dans le `.env` du backend : `DASHBOARD_URL_PUBLIQUE=http://<IP Tailscale du PC>:8001`, puis redémarrer le backend |
-| Pas de lien, erreur 404 dans les logs | Le modèle a inventé un numéro d'exercice (ex. 1) sans appeler `lister_exercices_electronique` | Les numéros sont 133, 134, 135 ; redemander ou citer l'exercice |
+| Pas de lien, erreur 404 dans les logs | Le modèle a inventé un numéro d'exercice (ex. 1) sans appeler `lister_exercices_electronique` | Corrigé : règle 1 ci-dessus + l'outil traduit la position (commit `11e77f1`) |
+| Le lien mène à `elec.ephec.be` (« adresse introuvable ») | Sans lien valable, le modèle en a inventé un | Corrigé : « n'invente jamais de lien » dans les règles et dans la réponse de l'outil |
 
 ## Reste à faire
 
