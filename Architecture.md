@@ -65,7 +65,7 @@ L'architecture suit la proposition du professeur :
 | Rappels et agenda | `creer_rappel`, `lister_rappels`, `supprimer_rappel`, `connecter_moodle`, `synchroniser_agenda_maintenant` | Gérer ses deadlines, importer Moodle |
 | Apprentissage | `proposer_exercice`, `enregistrer_difficulte`, `lister_difficultes`, `enregistrer_resultat`, `voir_progression` | S'entraîner, suivre ses lacunes |
 | Cours | `chercher_cours` | Retrouver une notion |
-| Électronique | `lister_exercices_electronique`, `ouvrir_atelier_electronique` | Exercices de schémas (voir [[Atelier électronique|Atelier-electronique]]) |
+| Électronique | `lister_exercices_electronique`, `ouvrir_atelier_electronique` | Exercices de schémas (voir [[Atelier-electronique]]) |
 | Suivi | `voir_dashboard`, `diagnostic_identite` | Lien vers le dashboard, test de l'identité |
 
 > Les 2 outils « Électronique » sont sur la branche `schema-electro`, pas encore fusionnée dans `main`.
