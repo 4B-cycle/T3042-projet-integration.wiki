@@ -9,7 +9,7 @@
 | Sprint 3 | 20/10 au 11/11 | Un tuteur fiable qui cite ses sources + rappels manuels | Terminé |
 | Sprint 4 | 11/11 au 25/11 | Exercices, difficultés, Moodle + notifications, station qui parle, une identité par étudiant | Terminé |
 | Sprint 5 | 25/11 au 09/12 | Lacunes, station (écran + LEDs), finitions et démo | Terminé |
-| Après le sprint 5 | 10/12 au 14/12 | Atelier électronique (schémas corrigés) | En cours (branche `schema-electro`) |
+| Après le sprint 5 | 10/12 au 14/12 | Atelier électronique (schémas corrigés) | Terminé |
 
 ---
 
