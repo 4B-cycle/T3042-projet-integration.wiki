@@ -1,7 +1,4 @@
 # Atelier électronique
-
-*Ajouté le 14/12/2026 · branche `schema-electro` (pas encore fusionnée dans `main`) · issues #232 à #236.*
-
 ## Le principe
 
 L'étudiant demande à s'entraîner sur un circuit. L'assistant lui donne un **lien** vers une page web où il **câble le schéma** sur une grille. La page **vérifie** le circuit et explique les erreurs.
@@ -101,9 +98,3 @@ En plus, depuis le commit `11e77f1` du serveur MCP : si le modèle donne la posi
 | Le lien ne s'ouvre pas (rien n'arrive au backend) | Il pointe vers `http://localhost:8001` : sur un autre appareil, `localhost` désigne cet appareil | Dans le `.env` du backend : `DASHBOARD_URL_PUBLIQUE=http://<IP Tailscale du PC>:8001`, puis redémarrer le backend |
 | Pas de lien, erreur 404 dans les logs | Le modèle a inventé un numéro d'exercice (ex. 1) sans appeler `lister_exercices_electronique` | Corrigé : règle 1 ci-dessus + l'outil traduit la position (commit `11e77f1`) |
 | Le lien mène à `elec.ephec.be` (« adresse introuvable ») | Sans lien valable, le modèle en a inventé un | Corrigé : « n'invente jamais de lien » dans les règles et dans la réponse de l'outil |
-
-## Reste à faire
-
-- #237 Ouvrir un exercice depuis le Tuteur IA · #238 Configurer le barème.
-- Les exercices s'affichent « Exercice #133 » au lieu de leur titre (`titreExercice` dans `src/routes/circuits.ts` cherche le titre du cours).
-- Fusionner `schema-electro` dans `main`.
