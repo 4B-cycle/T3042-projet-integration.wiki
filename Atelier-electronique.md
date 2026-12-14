@@ -51,7 +51,9 @@ npx prisma migrate dev     # crée la table schema_circuit et régénère le cli
 npm run seed:circuits      # crée les 3 exercices
 ```
 
-Puis **redémarrer le backend et le serveur MCP** (voir le piège ci-dessous).
+Dans le `.env` du backend, définir `DASHBOARD_URL_PUBLIQUE` (adresse du backend joignable par le navigateur, par exemple l'IP Tailscale du PC suivie de `:8001`).
+
+Puis **redémarrer le backend et le serveur MCP** (voir les pièges ci-dessous).
 
 ## Ce qu'il faut dans Open WebUI
 
@@ -78,7 +80,8 @@ Ne dis jamais que les exercices interactifs sont inaccessibles sans avoir d'abor
 | `GET /circuits` → 500 « reading 'findMany' » | Le backend gardait l'ancien client Prisma (sans `schemaCircuit`) : `tsx watch` ne surveille pas `node_modules` | `npx prisma migrate dev` puis redémarrer le backend |
 | « Je ne peux pas accéder aux exercices interactifs » | Prompt système sans consigne pour l'atelier | Ajouter la section ci-dessus |
 | Erreur « Unexpected role 'user' after role 'tool' » | Réponse interrompue (stop) : l'historique de la conversation est cassé pour Mistral | Ouvrir une nouvelle conversation |
-| Le lien ne s'ouvre pas sur un autre PC | Il pointe vers `http://localhost:8001` | Mettre l'adresse joignable (Tailscale) dans `BACKEND_PUBLIC_URL` côté MCP |
+| Le lien ne s'ouvre pas (rien n'arrive au backend) | Il pointe vers `http://localhost:8001` : sur un autre appareil, `localhost` désigne cet appareil | Dans le `.env` du backend : `DASHBOARD_URL_PUBLIQUE=http://<IP Tailscale du PC>:8001`, puis redémarrer le backend |
+| Pas de lien, erreur 404 dans les logs | Le modèle a inventé un numéro d'exercice (ex. 1) sans appeler `lister_exercices_electronique` | Les numéros sont 133, 134, 135 ; redemander ou citer l'exercice |
 
 ## Reste à faire
 

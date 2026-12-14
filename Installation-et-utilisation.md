@@ -34,6 +34,7 @@ npm run seed:circuits         # exercices de l'atelier électronique
 npm run dev                   # http://localhost:8001  (Swagger : /docs)
 ```
 
+- **`DASHBOARD_URL_PUBLIQUE`** : l'adresse du backend que le **navigateur** de l'étudiant peut joindre, par exemple `http://<IP Tailscale du PC>:8001`. Les liens de l'atelier et du dashboard sont construits avec elle. Sans elle, ils pointent vers `http://localhost:8001` et ne marchent que sur le PC du backend.
 - **Dans `.env`, écrire `127.0.0.1` et pas `localhost` dans `DATABASE_URL`.** Pourquoi : `localhost` peut être traduit en IPv6 (`::1`), alors que Docker n'ouvre PostgreSQL qu'en IPv4 → « Can't reach database server ».
 - Après un pull qui modifie `prisma/schema.prisma` : relancer `npx prisma migrate dev` **puis redémarrer** `npm run dev` (il ne recharge pas le client Prisma tout seul).
 
@@ -58,7 +59,6 @@ Variables utiles (facultatives) :
 | Variable | Défaut | Rôle |
 |---|---|---|
 | `BACKEND_URL` | `http://localhost:8001` | Adresse du backend vue par le MCP |
-| `BACKEND_PUBLIC_URL` | `BACKEND_URL` | Adresse du backend vue par le **navigateur** (liens de l'atelier) |
 | `AGENDA_SYNC_MINUTES` | `15` | Fréquence de la synchronisation Moodle |
 | `RAPPEL_PALIERS_HEURES` | `72,24,2` | Quand envoyer les notifications |
 | `NTFY_URL` | `https://ntfy.sh` | Serveur de notifications |
