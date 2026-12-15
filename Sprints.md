@@ -53,4 +53,3 @@ D'après l'historique Git du dépôt. La rétrospective de chaque sprint est à 
 | Sprint 5 (25/11 au 09/12) | Identité par JWT et Moodle par jeton (28/11) ; dashboard de progression (03/12 au 05/12) ; bouton RÉPÉTER (08/12) |
 | Après (10/12 au 14/12) | Station rangée en `modules/` et `tests/`, écran (11/12) ; atelier électronique : modèle, moteur, évaluateur, interface, Swagger, outils MCP (12/12 au 14/12) |
 
-**Rétrospective sprints 3 à 5 :** à compléter.
